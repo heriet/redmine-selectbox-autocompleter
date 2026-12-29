@@ -17,6 +17,10 @@
 
     var mo = new MutationObserver(initSelectboxAutocompleter);
     mo.observe(document.body, { attributes: true, childList: true, subtree: true });
+
+    $(document).on('click', '.assign-to-me-link', function() {
+      $('#issue_assigned_to_id').trigger('change');
+    });
   })();
 </script>
 <%
