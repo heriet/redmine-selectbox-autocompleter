@@ -1,0 +1,6 @@
+ja:
+  label_target_list: "対象リスト"
+  label_autocomplete_type: "オートコンプリートの種類"
+  label_autocomplete_type_select2: "Select2に変換"
+  label_autocomplete_type_datalist: "datalist付きのテキストボックスを追加"
+  label_autocomplete_type_jquery: "jQueryのテキストボックスを追加"
